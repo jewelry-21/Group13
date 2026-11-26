@@ -3,9 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="StyleSheet1.css">
     <title>Document</title>
 </head>
 <body>
-    
+
+    //login form and register form
+
+    <main class="page">
+        <section class="welcome-panel">
+            <div class="welcome-content">
+                <div class="brand-mark" aria-hidden="true">B</div>
+                <p class="eyebrow">BARANGAY SAN SEJUYA E-SERVICES</p>
+                <h1>Services for our community, made simpler.</h1>
+                <p class="welcome-text">
+                    Request documents, request assistance, submit concerns, and stay updated with your barangay.
+                </p>
+            </div>
+            <div class="decor-circle circle-one"></div>
+            <div class="decor-circle circle-two"></div>
+        </section>
+
+        <section class="form-panel">
+            <div class="form-wrap">
+                <div class="mobile-brand">
+                    <div class="brand-mark" aria-hidden="true">B</div>
+                    <span>BARANGAY SAN SEJUYA E-SERVICES</span>
+                </div>
+
+                <div class="form-heading">
+                    <p class="eyebrow">WELCOME OUR KA-BARANGAY!</p>
+                    <h2 id="formTitle">Login in to your account</h2>
+                    <p id="formSubtitle">Enter your details to access your account.</p>
+                </div>
+
+                <form id="loginForm" novalidate>
+                    <label for="loginEmail">Email address</label>
+                    <input id="loginEmail" name="email" type="email"
+                           placeholder="you@example.com" autocomplete="email" required>
+
+                    <label for="loginPassword">Password</label>
+                    <input id="loginPassword" name="password" type="password"
+                           placeholder="Enter your password" autocomplete="current-password" required>
+
+                    <div class="form-row">
+                        <label class="check-label">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="text-link" id="forgotLink">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="primary-button">Sign in</button>
+                    <p class="form-message" id="loginMessage" role="status"></p>
+
+                    <p class="switch-copy">
+                        Don’t have an account?
+                        <button type="button" class="text-link switch-button" data-form="register">
+                            Register Now!
+                        </button>
+
+                        //register account link
+
+                    </p>
+                </form>
+
+                <form id="registerForm" class="hidden" novalidate>
+                    <label for="fullName">Full name</label>
+                    <input id="fullName" name="fullName" type="text"
+                           placeholder="Juan Dela Cruz" autocomplete="name" required>
+
+                    <label for="registerEmail">Email address</label>
+                    <input id="registerEmail" name="email" type="email"
+                           placeholder="you@example.com" autocomplete="email" required>
+
+                    <label for="contactNumber">Contact number</label>
+                    <input id="contactNumber" name="contactNumber" type="tel"
+                           placeholder="09XX XXX XXXX" autocomplete="tel" required>
+
+                    <label for="registerPassword">Password</label>
+                    <input id="registerPassword" name="password" type="password"
+                           placeholder="At least 8 characters" autocomplete="new-password"
+                           minlength="8" required>
+
+                    <label class="check-label terms-label">
+                        <input type="checkbox" id="agreeTerms" required>
+                        <span>By registering an account, you agree to our Privacy Policy and consent to the collection, use, and protection of your personal information in accordance with our data privacy guidelines.</span>
+                    </label>
+
+                    <button type="submit" class="primary-button">Create account</button>
+                    <p class="form-message" id="registerMessage" role="status"></p>
+
+                    <p class="switch-copy">
+                        Already registered?
+                        <button type="button" class="text-link switch-button" data-form="login">
+                            Sign in
+                        </button>
+                    </p>
+                </form>
+
+                <footer class="form-footer">
+                    © 2025 Barangay San Sejuya E-Services Management System
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <script src="Script.js"></script>
+
 </body>
 </html>
